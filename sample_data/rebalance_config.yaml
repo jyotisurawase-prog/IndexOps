@@ -1,0 +1,17 @@
+# IndexOps Workbench Rebalance Configuration
+# Effective Date: 2026-04-15 (Q2 Quarterly Rebalance)
+
+effective_date: "2026-04-15"
+description: "Q2 2026 quarterly rebalance - remove INTC, maintain equal weight"
+changes:
+  add: []
+  remove: []
+  # For the first quarter, no changes - just recalculate equal weights
+  # Uncomment below to simulate a rebalance:
+  # add:
+  #   - ticker: "CRM"
+  #     name: "Salesforce Inc."
+  #     shares: 600000
+  #     currency: "USD"
+  # remove:
+  #   - ticker: "BAC"
